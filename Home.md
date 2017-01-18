@@ -1,4 +1,4 @@
-# Welcome to the 170101_LearnJava wiki!
+# Welcome to the 160918_LearnJava wiki!
 
 **This repository contains some source codes during learning Java step by step.**
 
