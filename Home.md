@@ -1,6 +1,6 @@
-# Welcome to the 160918_LearnJava wiki!
+# Welcome to the 160918_FootSteps wiki!
 
-**This repository contains some source codes during learning Java step by step.**
+**This repository contains some source codes during learning Java and etc step by step.**
 
 > List
 
