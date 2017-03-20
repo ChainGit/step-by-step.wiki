@@ -1,4 +1,4 @@
-# Welcome to the 160918_FootSteps wiki!
+# Welcome to the step-by-step wiki!
 
 **This repository contains some source codes during learning Java and etc step by step.**
 
