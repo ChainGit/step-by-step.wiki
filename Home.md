@@ -8,3 +8,5 @@ Bxd: Follow the teacher XiangDong Bi to learn Java SE basic knowledge.<br>
 <br>
 Ldc: Follow the teacher Daocheng Liu to learn MySQL basic usage.<br>
 <br>
+Tgjdbc: Follow the teacher Gang Tong to learn JDBC basic usage.<br>
+<br>
