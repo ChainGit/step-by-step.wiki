@@ -16,3 +16,5 @@ Tgweb: Follw the teacher Gang Tong to lean Java Web basic knowledge and usage.<b
 <br>
 Jsplab: This is my JSP lesson execrise.<br>
 <br>
+TgStruts2: :Learn JAVA WEB Struts2 basic usage.<br>
+<br>
